@@ -1,0 +1,124 @@
+/* ===== IRCTC Fast Booker - Floating Console ===== */
+#irctc-console {
+  position: fixed;
+  top: 80px;
+  right: 20px;
+  width: 320px;
+  background: #1a1a2e;
+  border: 1px solid #3a3a5e;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,.5);
+  z-index: 2147483647;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: #eee;
+  overflow: hidden;
+  font-size: 13px;
+}
+
+#irctc-console .irctc-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  background: linear-gradient(135deg, #16213e, #0f3460);
+  cursor: move;
+  user-select: none;
+  border-bottom: 1px solid #3a3a5e;
+}
+
+#irctc-console .irctc-title {
+  font-weight: 700;
+  font-size: 14px;
+  flex: 1;
+}
+
+#irctc-console .irctc-status {
+  background: #e94560;
+  color: #fff;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+#irctc-console .irctc-head-btns button {
+  background: transparent;
+  border: none;
+  color: #ccc;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 0 4px;
+}
+#irctc-console .irctc-head-btns button:hover { color: #fff; }
+
+#irctc-console .irctc-body { padding: 10px 12px; }
+
+#irctc-console .irctc-progress-wrap {
+  height: 6px;
+  background: #2a2a4a;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+#irctc-console .irctc-progress {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #e94560, #ff7700);
+  transition: width .4s ease;
+}
+
+#irctc-console .irctc-step {
+  font-weight: 600;
+  margin-bottom: 4px;
+  min-height: 18px;
+}
+
+#irctc-console .irctc-timer {
+  font-size: 12px;
+  color: #aaa;
+  margin-bottom: 8px;
+}
+
+#irctc-console .irctc-mode {
+  font-size: 11px;
+  color: #22c55e;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+#irctc-console .irctc-logs {
+  max-height: 160px;
+  overflow-y: auto;
+  background: #0f0f1f;
+  border-radius: 6px;
+  padding: 6px 8px;
+  font-family: 'Courier New', monospace;
+  font-size: 11px;
+  margin-bottom: 8px;
+}
+
+#irctc-console .irctc-log { color: #8ab4f8; margin-bottom: 2px; }
+#irctc-console .irctc-log.success { color: #4caf50; }
+#irctc-console .irctc-log.warn { color: #ff9800; }
+#irctc-console .irctc-log.error { color: #e94560; }
+
+#irctc-console .irctc-controls {
+  display: flex;
+  gap: 6px;
+}
+
+#irctc-console .irctc-btn {
+  flex: 1;
+  padding: 7px 0;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 12px;
+  transition: transform .1s;
+}
+#irctc-console .irctc-btn:active { transform: scale(.97); }
+#irctc-console .irctc-btn.primary { background: #22c55e; color: #fff; }
+#irctc-console .irctc-btn.danger { background: #e94560; color: #fff; }
+#irctc-console .irctc-btn:disabled { opacity: .4; cursor: not-allowed; }
