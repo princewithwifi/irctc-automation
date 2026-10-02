@@ -1,0 +1,47 @@
+{
+  "manifest_version": 3,
+  "name": "IRCTC Fast Booker",
+  "version": "2.0.0",
+  "description": "Book IRCTC train tickets in seconds. Auto-fills everything, you just solve CAPTCHA and pay.",
+  "permissions": [
+    "storage",
+    "alarms",
+    "notifications",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://www.irctc.co.in/*",
+    "https://irctc.co.in/*"
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "scripts": ["background/background.js"]
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.irctc.co.in/*", "https://irctc.co.in/*"],
+      "js": ["content/content.js"],
+      "css": ["content/inject.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "irctc-fast-booker@extension",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
+  "icons": {
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
