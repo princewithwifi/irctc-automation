@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "site": "eticket",
+  "note": "New IRCTC beta site (Jul 2026) - FALLBACK only. Extension targets /nget/ primarily. Selectors are GUESSES - run Recon to verify/fill exact values.",
+  "selectors": {
+    "loginTrigger": ["#loginModalDisplayId", ".loginText"],
+    "username": ["#userId", "input[name=\"userId\"]"],
+    "password": ["#pwd", "input[name=\"password\"]"],
+    "captchaInput": ["#nlpAnswer", "#captcha"],
+    "captchaImage": ["#nlpCaptchaImg", "#captchaImg"],
+    "signinBtn": ["#loginbutton", ".loginBtn"],
+    "from": ["#fromStation", "#origin"],
+    "to": ["#toStation", "#destination"],
+    "date": ["#jDate", "#journeyDate"],
+    "searchBtn": ["#search_btn", "#searchTrains", ".search_btn"],
+    "trainRow": [".train-list-2", ".trainListEntityDivision"],
+    "bookBtn": [".bookBtn", "#book_ticket"],
+    "passengerName": ["input[name*=\"passengerName\"]"],
+    "passengerAge": ["input[name*=\"passengerAge\"]"],
+    "passengerGender": ["select[name*=\"passengerGender\"]"],
+    "passengerBerth": ["select[name*=\"berthChoice\"]"],
+    "addPassenger": [".addPassenger", "#addPassengerLink"],
+    "mobile": ["input[name*=\"mobile\"]", "#mobileNo"],
+    "continueBtn": ["#continue", ".continueBtn"],
+    "reviewCaptcha": ["#nlpAnswer"],
+    "otpInput": ["input[name*=\"otp\"]", "#otp"],
+    "otpVerify": ["#otpVerify", "#verifyOtp"],
+    "payBtn": ["#makePayment", "#upsidePayment"],
+    "ewallet": [".ewallet-option", "#_E_WALLET"]
+  }
+}
