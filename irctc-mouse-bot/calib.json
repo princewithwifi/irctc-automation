@@ -1,0 +1,46 @@
+{
+  "from_field": [
+    191,
+    108
+  ],
+  "to_field": [
+    170,
+    143
+  ],
+  "date_field": [
+    249,
+    178
+  ],
+  "search_btn": [
+    98,
+    248
+  ],
+  "book1_btn": [
+    191,
+    455
+  ],
+  "pax_name": [
+    192,
+    704
+  ],
+  "pax_age": [
+    444,
+    704
+  ],
+  "gender_select": [
+    143,
+    739
+  ],
+  "berth_select": [
+    398,
+    739
+  ],
+  "continue_btn": [
+    84,
+    845
+  ],
+  "pay_btn": [
+    101,
+    1009
+  ]
+}
